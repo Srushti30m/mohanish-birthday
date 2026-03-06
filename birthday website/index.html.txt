@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ffd6e8,#ffeef6);
+margin:0;
+padding:0;
+text-align:center;
+}
+
+section{
+padding:60px 20px;
+}
+
+h1,h2{
+color:#e91e63;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.photo{
+width:250px;
+border-radius:15px;
+margin:10px;
+}
+
+.note{
+font-size:15px;
+color:#444;
+margin-bottom:30px;
+}
+
+.button{
+background:#e91e63;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.wheel{
+font-size:22px;
+margin-top:20px;
+color:#333;
+}
+
+.option{
+border:1px solid #ddd;
+padding:20px;
+margin:15px;
+border-radius:12px;
+background:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section>
+<div class="container">
+<h1>Happy Birthday My Love 🎂</h1>
+<p>I made this small website just for you. Scroll and explore everything I prepared for you today ❤️</p>
+</div>
+</section>
+
+
+<section>
+<div class="container">
+<h2>1. A message for you</h2>
+
+<p>
+You mean so much to me. You have been my comfort, my happiness and someone who makes life feel lighter.  
+Today is about celebrating you and reminding you how special you are to me.
+</p>
+
+</div>
+</section>
+
+
+<section>
+<div class="container">
+<h2>2. Your photos, my notes</h2>
+
+<img class="photo" src="photo1.jpg">
+<p class="note">One of my favourite moments with you.</p>
+
+<img class="photo" src="photo2.jpg">
+<p class="note">You make ordinary days feel special.</p>
+
+<img class="photo" src="photo3.jpg">
+<p class="note">Being with you is always my favourite place.</p>
+
+</div>
+</section>
+
+
+<section>
+<div class="container">
+
+<h2>3. A playlist I made for you</h2>
+
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/playlist/YOURPLAYLISTID"
+width="100%" height="352" frameborder="0"
+allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+
+</div>
+</section>
+
+
+<section>
+<div class="container">
+<h2>4. Something I need to say</h2>
+
+<p>
+There was a moment when I was wrong and I hurt you.  
+I am truly sorry for that. You deserve honesty, care and effort from me.  
+I want you to know that I have learned from that moment and I want to keep growing with you.
+</p>
+
+</div>
+</section>
+
+
+<section>
+<div class="container">
+
+<h2>5. Spin your birthday gift</h2>
+
+<button class="button" onclick="spin()">Spin</button>
+
+<div class="wheel" id="gift"></div>
+
+</div>
+</section>
+
+
+<section>
+<div class="container">
+
+<h2>6. How do you want to celebrate?</h2>
+
+<div class="option">
+<h3>Dance Night 💃</h3>
+<p>BALLR / High Spirits / L7</p>
+</div>
+
+<div class="option">
+<h3>Cute Dinner 🍽</h3>
+<p>Cozy cafe + cake</p>
+</div>
+
+<div class="option">
+<h3>Drive + Music 🚗</h3>
+<p>Night drive with playlist</p>
+</div>
+
+<div class="option">
+<h3>Your Choice 👑</h3>
+<p>You decide the plan</p>
+</div>
+
+</div>
+</section>
+
+
+<script>
+
+const gifts=[
+"Extra birthday kiss 💋",
+"Your favourite dessert 🍰",
+"A surprise gift 🎁",
+"A long hug ❤️",
+"You choose the next date ✨"
+]
+
+function spin(){
+const random=gifts[Math.floor(Math.random()*gifts.length)]
+document.getElementById("gift").innerText=random
+}
+
+</script>
+
+</body>
+</html>
